@@ -1,0 +1,25 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+input{
+    height: 40px;
+    width:300px;
+    border: 2.5px solid black;
+    border-radius: 5px;
+    font-size: 17px;
+    padding-left: 10px;
+ 
+}
+
+button{
+    height: 40px;
+    width: 150px;
+    border-radius: 7px;
+    background-color: rgba(168, 208, 58, 0.875);
+    cursor: pointer;
+}
+
